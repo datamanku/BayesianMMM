@@ -1,0 +1,7 @@
+
+py --list
+py --version
+py -3.11
+py -3.11 -m venv .mmm
+.mmm\Scripts\activate
+python --version
